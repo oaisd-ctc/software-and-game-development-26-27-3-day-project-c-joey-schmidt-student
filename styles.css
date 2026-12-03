@@ -23,7 +23,7 @@ div#two img{
     border-color: lightgreen;
     border-radius: 25px;
     width: 600px;
-    height: 350px;
+    height: 450px;
     align-items: center;
 
     
@@ -41,7 +41,7 @@ div#three img{
     border-color: lightblue;
     border-radius: 25px;
     width: 600px;
-    height: 350px;
+    height: 450px;
     align-items: center;
 
 }
@@ -58,7 +58,7 @@ div#pyraminx img{
     border-color: rgb(255, 105, 255);
     border-radius: 25px;
     width: 600px;
-    height: 350px;
+    height: 450px;
     align-items: center;
 
 }
@@ -75,7 +75,7 @@ div#megaminx img{
     border-color: rgb(255, 107, 107);
     border-radius: 25px;
     width: 600px;
-    height: 350px;
+    height: 450px;
     align-items: center;
 
 }
