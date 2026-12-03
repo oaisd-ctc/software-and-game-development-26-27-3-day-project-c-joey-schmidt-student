@@ -12,16 +12,113 @@
             <image src="images/2X2_Notation_BlogImage_75badb3d-5646-4e97-8f7d-522f4e7b69bf.webp" alt="Rubik's cube 2x2">
         </div>
         <div id="twoint" class="text">
-            <h1>This is the way to solve a 2x2 Rubik's Cube.</h1>
+            <h1>This is the algorithm fo a 2x2 rubik's cube</h1>
+            <h2>step 1: solve the first layer</h2>
+            <p>Pick any color as “white” and keep it on the bottom. Algorithm to drop a white corner into place: R′ D′ R D — repeat 1, 3, or 5 times until the corner is in the correct slot with white on bottom Hold the target corner at bottom‑front‑right (below its top‑front‑right slot). Repeat until it drops in. Repeat for all four white corners, keeping solved corners away from the working slot</p>
+            <h2>step 2: Orient the Top Corners (OLL)</h2>
+            <p>Pick any color as “white” and keep it on the bottom. Algorithm to drop a white corner into place: R′ D′ R D — repeat 1, 3, or 5 times until the corner is in the correct slot with white on bottom. Hold the target corner at bottom‑front‑right (below its top‑front‑right slot). Repeat until it drops in. Repeat for all four white corners, keeping solved corners away from the working slot</p>
+            <h2>step 3: Permute the Top Corners (PLL)</h2>
+            <p>With all top corners oriented, position them in the correct spots. Algorithm: R U R′ U′ L′ U R′ U′ L — repeat until all corners are in place. This cycles corners without disturbing the first layer. If only one corner is in the right spot, use a different case from the 3x3 method, but for 2x2 the above works for all cases</p>
         </div>
         <div id="three" class="rubik's-cube">
             <image src="images/image.png" alt="Rubik's cube 2x2">
         </div>
+        <div id="threeint" class="text">
+            <h1>This is how you can solve a 3x3 rubik's cube</h1>
+            <h2>step 1: make the white cross</h2>
+            <p>on the 3x3 rubiks cube make the white cross and make sure the edge peicecs match with each of there centers so the white red edge piece match with the red center.</p>
+            <h2>step 2: move the corners into place</h2>
+            <p>first locate the white couner that goes with the certain centers like red and blue center should match with the red, blue and white couner and then do this algorithem: R, U, R', U' (make sure the white plus is at the bottom of the cube.)</p>
+            <h2>step 3: sovle the sencond layer</h2>
+            <p>two cases:
+                first case ( if edge needs to go to the right):
+                move the edge peice that needs to go to the right edge spot to above its color center make sure its not yellow, if you solve white first, the algorithm is: U R U' R' U' F' U F.
+                sencond case(if edge needs to go left):
+                same as the right but all left the algorthim is: U' L' U L U F U' F'.
+            </p>
+            <h2>step 4: make yellow cross</h2>
+            <p>depending on what you got you could get a Dot, L, or line, if you got the dot do this algorithm  fo all of them byut some are pacific: F R U R' U' F', not if you did that on the dot it should go to the l back sure with the l you rotate your entir cube to make the l a backwards L and then do the algorithm again to the line and from ther line make sure its horitzontal and not vertical and then do the algorithm again.</p>
+            <h2>step 5: match the yellow edges</h2>
+            <p>now at this poit you should have the yellow cross we need to move the edges into place match you edges you have now two of them should match up if you have two directly across from eachother do this algorithm: U R U' R' U' F' U F, to get them right next to eachother and move the cube to make one of those matched colors to the back and the ohter to the right and then do the algorithm again. </p>
+            <h2>step 6: match the corners</h2>
+            <p>find a corner that matches with the three centers for example: yellow, blue, and red, and do this algorithm: U R U' L' U R' U' L, until all the corners are in the right spots this will/won't fully solve the cube sometimes o=if your lucky it will and you would have to do this last algorithm. (if none of youtr cou=rners match choose a random one do the algorithm until you get one matching corner.)</p>
+            <h2>step 7: finish the cube</h2>
+            <p>start with the corners all on the right side (if you have tree that last corner should be in the top-left the one you start with is on the bottom-right of the yellow area) from there you do the algorithm to solve the corners: R' D' R D. </p>
+        </div>
         <div id="pyraminx" class="rubik's-cube">
             <image src="images/gancube-classroom-pyraminx-pc-11.webp" alt="Rubik's cube 2x2">
         </div>
+        <div id="pyraminxint" class="text">
+            Step 1: Match the Tips
+        <p>Look at each of the four small tip points. Rotate each tip until its color matches the center piece directly below it. This does not disturb other pieces</p>
+
+Notation: Just turn each tip individually (no algorithm needed).
+
+Step 2: Solve the Bottom Face Centers
+Choose a color (often yellow) as your bottom face.
+
+Rotate the axial pieces so that the three centers on one face are all that color.
+
+This also positions the side centers of the bottom layer 
+GANCUBE
+GANCUBE
+.
+
+Notation: Use U, L, R, B turns to align centers.
+
+Step 3: Insert First-Layer Edges
+Find an edge in the upper layer that has the bottom-layer color.
+
+Right insertion algorithm:
+
+Code
+
+Copy
+R' L R L'
+(Hold the edge on the right, yellow sticker above its target) 
+Speedcubing.org
+Speedcubing.org
+
+Left insertion algorithm:
+
+Code
+
+Copy
+L R' L' R
+(Hold the edge on the left, yellow sticker above its target) 
+Speedcubing.org
+Speedcubing.org
+
+Repeat until all three bottom-layer edges are in place.
+
+Step 4: Solve the Last Layer
+Now solve the remaining edges and corners on the top layer.
+
+Case 1 (edge on right):
+
+Code
+
+Copy
+R' L R L'
+Case 2 (edge on left):
+
+Code
+
+Copy
+L R' L' R
+Corner algorithm (if needed):
+
+Code
+
+Copy
+R U R' U'
+(Turn top layer to position corner, then execute)
+        </div>
         <div id="megaminx" class="rubik's-cube">
             <image src="images/Step5b_alg.webp" alt="Rubik's cube 2x2">
+        </div>
+        <div id="megeminxint" class="text">
+
         </div>
         <div id="header" class="title">
             <img src="3d-rendering-of-rubik-s-cube-puzzle-toy-on-transparent-background-ai-generative-free-png.webp" alt="rubixcubeimg">
