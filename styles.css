@@ -1,6 +1,8 @@
 body {
-    background-color: gray;
+    background-color: rgb(49, 138, 190);
     display: flex;
+    border-color: lightblue;
+    border-width: solid 5px;
 }
 
 div#header img{
