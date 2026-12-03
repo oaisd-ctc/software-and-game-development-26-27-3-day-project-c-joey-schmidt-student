@@ -1,5 +1,11 @@
+html, body {
+  min-height: 100%;
+  margin: 0;
+}
 body {
-    background-color: rgb(49, 138, 190);
+    background: linear-gradient(180deg, #ff0000, #1900ff);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     display: flex;
     border-color: lightblue;
     border-width: solid 5px;
