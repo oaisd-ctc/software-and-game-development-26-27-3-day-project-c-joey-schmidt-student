@@ -51,75 +51,62 @@
         <div id="pyraminxint" class="text">
             Step 1: Match the Tips
         <p>Look at each of the four small tip points. Rotate each tip until its color matches the center piece directly below it. This does not disturb other pieces</p>
-
-Notation: Just turn each tip individually (no algorithm needed).
-
-Step 2: Solve the Bottom Face Centers
-Choose a color (often yellow) as your bottom face.
-
-Rotate the axial pieces so that the three centers on one face are all that color.
-
-This also positions the side centers of the bottom layer 
-GANCUBE
-GANCUBE
-.
-
-Notation: Use U, L, R, B turns to align centers.
-
-Step 3: Insert First-Layer Edges
-Find an edge in the upper layer that has the bottom-layer color.
-
-Right insertion algorithm:
-
-Code
-
-Copy
-R' L R L'
-(Hold the edge on the right, yellow sticker above its target) 
-Speedcubing.org
-Speedcubing.org
-
-Left insertion algorithm:
-
-Code
-
-Copy
-L R' L' R
-(Hold the edge on the left, yellow sticker above its target) 
-Speedcubing.org
-Speedcubing.org
-
-Repeat until all three bottom-layer edges are in place.
-
-Step 4: Solve the Last Layer
-Now solve the remaining edges and corners on the top layer.
-
-Case 1 (edge on right):
-
-Code
-
-Copy
-R' L R L'
-Case 2 (edge on left):
-
-Code
-
-Copy
-L R' L' R
-Corner algorithm (if needed):
-
-Code
-
-Copy
-R U R' U'
-(Turn top layer to position corner, then execute)
+        <h2>Step 2: Solve the Bottom Face Centers</h2>
+        <p>Choose a color (often yellow) as your bottom face. Rotate the big triangle center pieces so that the three centers on one face are all that color. This also positions the side centers of the bottom layer. Notation: Use U, L, R, B turns to align centers.</p>
+        <h2>Step 3: Insert First-Layer Edges</h2>
+        <p>Find an edge in the upper layer that has the bottom-layer color. Right insertion algorithm: R' L R L' (Hold the edge on the right, yellow sticker above its target) </p>
+        <p>Left insertion algorithm: L R' L' R (Hold the edge on the left, yellow sticker above its target) Repeat until all three bottom-layer edges are in place.</p>
+        <h2>Step 4: Solve the Last Layer</h2>
+        <p>Now solve the remaining edges and corners on the top layer. Case 1 (edge on right): R' L R L', Case 2 (edge on left): L R' L' R Corner algorithm (if needed): R U R' U' (Turn top layer to position corner, then execute)</p>
         </div>
         <div id="megaminx" class="rubik's-cube">
             <image src="images/Step5b_alg.webp" alt="Rubik's cube 2x2">
         </div>
         <div id="megeminxint" class="text">
+        <h2>Step 1: Build the White Star (First Layer Edges)</h2>
+        <p>Start with the white center on top or bottom (whichever feels easier) and match the 5 white edge pieces to their adjacent center colors, just like a 3x3 cross.</p>
+        <p>Line up the non-white color of a white edge piece with its matching side center.</p>
+        <p>Rotate that edge into the white face so both the white center and the side center match.</p>
+         <p>Once done, place white on the bottom and keep gray on the top for the rest of the solve.</p>
 
-        </div>
+        <h2>Step 2: Insert the White Corners</h2>
+        <p>Find a corner piece with white and two matching side colors.</p>
+        <p>Position the corner above (or below) the slot between those two matching center colors.</p>
+        <p>Repeat the right-hand "sexy move" until the corner drops in with white facing down:</p>
+        <p>Insert right: R U R' U'</p>
+        <p>Insert left (if mirrored): L' U' L U</p>
+
+        <h2>Step 3: Solve the Lower &amp; Middle Layers</h2>
+        <p>Work your way down from the bottom layer through the middle bands. You can use either a layer-by-layer approach (edges, then corners/blocks) or pair corners and edges together like F2L on a 3x3.</p>
+        <p>Middle/Side Edges: Line up the edge's front color with its matching center, push it away from its target slot, and use a 3x3 edge-insertion sequence:</p>
+        <p>To place on the right: U R U' R' U' F' U F</p>
+        <p>To place on the left: U' L' U L U F U' F'</p>
+        <p>Remaining Lower Corners &amp; Blocks: Bring any unsolved lower corner up to the top layer, line it up between its two matching side centers, and insert it with R U R' U'.</p>
+
+        <h2>Step 4: Form the Gray Star (Top Edge Orientation)</h2>
+        <p>With gray on top, look at the 5 top-layer edges to see how many have gray facing up. You will see 1 edge, 3 edges, or all 5.</p>
+        <p>Algorithm (Edge Flip): F R U R' U' F'</p>
+        <p>Hold the top layer so the unsolved gray edges sit in the proper spot (for example, if two adjacent edges need flipping, position them in the front/right area), run F R U R' U' F', and repeat until all 5 edges show gray on top.</p>
+
+        <h2>Step 5: Position the Gray Edges (Edge Permutation)</h2>
+        <p>Now make sure all 5 gray top edges match the side center colors right below them.</p>
+        <p>Rotate U until at least two gray edges match their side centers.</p>
+        <p>Place two solved edges at the front and right (or back/right) and run a cycle algorithm to swap the remaining edges:</p>
+        <p>R U R' U R U2' R' (or repeat until all 5 edges align)</p>
+
+        <h2>Step 6: Position the Gray Corners (Corner Permutation)</h2>
+        <p>Check the 5 gray top corners to see if any are already in the right spot (matching the three surrounding colors, even if twisted).</p>
+        <p>If one corner is in its home spot, hold it in the front-right position.</p>
+        <p>Run this corner-cycling algorithm to rotate the other corners around until they all sit in their matching slots:</p>
+        <p>U R U' L' U R' U' L</p>
+
+        <h2>Step 7: Twist the Gray Corners (Corner Orientation)</h2>
+        <p>Finally, twist any unaligned gray corners so gray faces up on all 5 corners without scrambling the rest of the cube.</p>
+        <p>Hold the cube with one unsolved corner in the front-right top slot.</p>
+        <p>Repeat this corner-twisting pair until that single corner shows gray on top:</p>
+        <p>R' D' R D (or R U R' U' / R' D' R D depending on how you hold the cube—stay consistent on that one corner!)</p>
+        <p>Crucial: Once that single corner is solved, do not rotate the whole cube. Only turn the top face (U) to bring the next unsolved corner into the front-right position, and repeat R' D' R D until the entire Megaminx is solved.</p>
+</div>
         <div id="header" class="title">
             <img src="3d-rendering-of-rubik-s-cube-puzzle-toy-on-transparent-background-ai-generative-free-png.webp" alt="rubixcubeimg">
         </div>
